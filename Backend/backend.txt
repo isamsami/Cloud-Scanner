@@ -1,0 +1,21 @@
+we want the backend to look like this:
+backend/
+  src/
+    db/
+      index.js
+      queries.js
+      migrations/
+    routes/
+      auth.js
+      users.js
+    controllers/
+      authController.js
+      userController.js
+    middleware/
+      auth.js
+    app.js
+    server.js
+  package.json
+  .env
+
+right now its fine but in the future we will migrate to a cleaner more professional look.

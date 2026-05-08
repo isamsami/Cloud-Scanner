@@ -12,3 +12,6 @@ Moving on to the frontend:
 run "npx create-react-app ." to start a react project, the . at the end creates it in the directory.
 run "npm start" to start running the frontend
 run "curl http://localhost:5000/api" to see if the front end is fetching from the backend
+
+In the Database:
+
