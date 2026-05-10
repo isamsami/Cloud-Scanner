@@ -1,0 +1,38 @@
+/* SharedView.module.css — shared page header styles used across views */
+
+.pageHeader { margin-bottom: 24px; }
+
+.pageTitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: -0.3px;
+}
+
+.pageSubtitle {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  margin-top: 3px;
+}
+
+.pillRow {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 12px;
+  border-radius: 99px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.pillTeal  { background: rgba(45,212,191,0.1);  color: var(--accent-teal); }
+.pillAmber { background: rgba(245,158,11,0.1);  color: var(--accent-amber); }
+.pillRed   { background: rgba(248,113,113,0.1); color: var(--accent-red); }
+.pillGray  { background: rgba(107,114,128,0.1); color: var(--accent-gray); }
